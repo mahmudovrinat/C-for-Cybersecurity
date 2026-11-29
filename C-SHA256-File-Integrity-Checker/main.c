@@ -1,1 +1,110 @@
-LyoKICogU0hBLTI1NiBmaWxlIGludGVncml0eSBjaGVja2VyCiAqCiAqIEJ1aWxkIHdpdGggR0NDIGFuZCB0aGUgT3BlblNTTCBkZXZlbG9wbWVudCBsaWJyYXJ5LiBPbiBVYnVudHUgb3IKICogR2l0SHViIENvZGVzcGFjZXMsIGluc3RhbGwgdGhlIGRlcGVuZGVuY2llcyBpZiBuZWVkZWQ6CiAqICAgc3VkbyBhcHQtZ2V0IHVwZGF0ZQogKiAgIHN1ZG8gYXB0LWdldCBpbnN0YWxsIGJ1aWxkLWVzc2VudGlhbCBsaWJzc2wtZGV2CiAqCiAqIEJ1aWxkIGFuZCB0ZXN0IGZyb20gdGhpcyBkaXJlY3Rvcnk6CiAqICAgZ2NjIC1zdGQ9YzExIC1XYWxsIC1XZXh0cmEgLXBlZGFudGljIG1haW4uYyAtbyBjaGVja19maWxlIC1sY3J5cHRvCiAqICAgcHJpbnRmICdhYmMnID4gc2hhMjU2LWRlbW8udHh0CiAqICAgLi9jaGVja19maWxlIHNoYTI1Ni1kZW1vLnR4dCBiYTc4MTZiZjhmMDFjZmVhNDE0MTQwZGU1ZGFlMjIyM2IwMDM2MWEzOTYxNzdhOWNiNDEwZmY2MWYyMDAxNWFkCiAqCiAqIEV4cGVjdGVkIHJlc3VsdDogRmlsZSBpcyB1bmNoYW5nZWQuCiAqIENoYW5nZSB0aGUgZmlsZSB3aXRoICJwcmludGYgJ2FiY2QnID4gc2hhMjU2LWRlbW8udHh0IiwgdGhlbiByZXBlYXQKICogdGhlIHNhbWUgLi9jaGVja19maWxlIGNvbW1hbmQuIEV4cGVjdGVkIHJlc3VsdDogRmlsZSBoYXMgY2hhbmdlZC4KICoKICogRm9yIHlvdXIgb3duIGZpbGUsIHN1cHBseSBhIFNIQS0yNTYgaGFzaCBmcm9tIGEgdHJ1c3RlZCBzb3VyY2UKICogb3Igb25lIHlvdSByZWNvcmRlZCB3aGlsZSB0aGUgZmlsZSB3YXMga25vd24gdG8gYmUgY29ycmVjdC4KICogRXhpdCBjb2RlczogMCA9IG1hdGNoLCAxID0gZXJyb3IsIDIgPSBtaXNtYXRjaC4KICovCgojaW5jbHVkZSA8Y3R5cGUuaD4KI2luY2x1ZGUgPHN0ZGlvLmg+CiNpbmNsdWRlIDxzdHJpbmcuaD4KI2luY2x1ZGUgPG9wZW5zc2wvZXZwLmg+CgojZGVmaW5lIEhBU0hfTEVOR1RIIDY0CgppbnQgbWFpbihpbnQgYXJnYywgY2hhciAqYXJndltdKSB7CiAgICBpZiAoYXJnYyAhPSAzKSB7CiAgICAgICAgZnByaW50ZihzdGRlcnIsICJVc2FnZTogJXMgPGZpbGU+IDxleHBlY3RlZF9zaGEyNTY+XG4iLCBhcmd2WzBdKTsKICAgICAgICByZXR1cm4gMTsKICAgIH0KCiAgICBjb25zdCBjaGFyICpmaWxlbmFtZSA9IGFyZ3ZbMV07CiAgICBjb25zdCBjaGFyICpleHBlY3RlZCA9IGFyZ3ZbMl07CgogICAgaWYgKHN0cmxlbihleHBlY3RlZCkgIT0gSEFTSF9MRU5HVEggfHwKICAgICAgICBzdHJzcG4oZXhwZWN0ZWQsICIwMTIzNDU2Nzg5YWJjZGVmQUJDREVGIikgIT0gSEFTSF9MRU5HVEgpIHsKICAgICAgICBmcHJpbnRmKHN0ZGVyciwgIkV4cGVjdGVkIFNIQS0yNTYgbXVzdCBjb250YWluIDY0IGhleGFkZWNpbWFsIGNoYXJhY3RlcnMuXG4iKTsKICAgICAgICByZXR1cm4gMTsKICAgIH0KCiAgICBGSUxFICpmaWxlID0gZm9wZW4oZmlsZW5hbWUsICJyYiIpOwogICAgaWYgKGZpbGUgPT0gTlVMTCkgewogICAgICAgIGZwcmludGYoc3RkZXJyLCAiQ291bGQgbm90IG9wZW4gZmlsZTogJXNcbiIsIGZpbGVuYW1lKTsKICAgICAgICByZXR1cm4gMTsKICAgIH0KCiAgICBFVlBfTURfQ1RYICpjb250ZXh0ID0gRVZQX01EX0NUWF9uZXcoKTsKICAgIGlmIChjb250ZXh0ID09IE5VTEwgfHwgRVZQX0RpZ2VzdEluaXRfZXgoY29udGV4dCwgRVZQX3NoYTI1NigpLCBOVUxMKSAhPSAxKSB7CiAgICAgICAgZnByaW50ZihzdGRlcnIsICJDb3VsZCBub3QgaW5pdGlhbGl6ZSBTSEEtMjU2LlxuIik7CiAgICAgICAgRVZQX01EX0NUWF9mcmVlKGNvbnRleHQpOwogICAgICAgIGZjbG9zZShmaWxlKTsKICAgICAgICByZXR1cm4gMTsKICAgIH0KCiAgICB1bnNpZ25lZCBjaGFyIGJ1ZmZlcls0MDk2XTsKICAgIHNpemVfdCBieXRlc1JlYWQ7CgogICAgd2hpbGUgKChieXRlc1JlYWQgPSBmcmVhZChidWZmZXIsIDEsIHNpemVvZihidWZmZXIpLCBmaWxlKSkgPiAwKSB7CiAgICAgICAgaWYgKEVWUF9EaWdlc3RVcGRhdGUoY29udGV4dCwgYnVmZmVyLCBieXRlc1JlYWQpICE9IDEpIHsKICAgICAgICAgICAgZnByaW50ZihzdGRlcnIsICJDb3VsZCBub3QgdXBkYXRlIFNIQS0yNTYuXG4iKTsKICAgICAgICAgICAgRVZQX01EX0NUWF9mcmVlKGNvbnRleHQpOwogICAgICAgICAgICBmY2xvc2UoZmlsZSk7CiAgICAgICAgICAgIHJldHVybiAxOwogICAgICAgIH0KICAgIH0KCiAgICBpbnQgcmVhZEVycm9yID0gZmVycm9yKGZpbGUpOwogICAgZmNsb3NlKGZpbGUpOwogICAgaWYgKHJlYWRFcnJvcikgewogICAgICAgIGZwcmludGYoc3RkZXJyLCAiQ291bGQgbm90IHJlYWQgZmlsZTogJXNcbiIsIGZpbGVuYW1lKTsKICAgICAgICBFVlBfTURfQ1RYX2ZyZWUoY29udGV4dCk7CiAgICAgICAgcmV0dXJuIDE7CiAgICB9CgogICAgdW5zaWduZWQgY2hhciBkaWdlc3RbRVZQX01BWF9NRF9TSVpFXTsKICAgIHVuc2lnbmVkIGludCBkaWdlc3RMZW5ndGg7CiAgICBpbnQgZmluaXNoZWQgPSBFVlBfRGlnZXN0RmluYWxfZXgoY29udGV4dCwgZGlnZXN0LCAmZGlnZXN0TGVuZ3RoKTsKICAgIEVWUF9NRF9DVFhfZnJlZShjb250ZXh0KTsKCiAgICBpZiAoZmluaXNoZWQgIT0gMSB8fCBkaWdlc3RMZW5ndGggIT0gSEFTSF9MRU5HVEggLyAyKSB7CiAgICAgICAgZnByaW50ZihzdGRlcnIsICJDb3VsZCBub3QgZmluaXNoIFNIQS0yNTYgY2FsY3VsYXRpb24uXG4iKTsKICAgICAgICByZXR1cm4gMTsKICAgIH0KCiAgICBjaGFyIGFjdHVhbEhhc2hbSEFTSF9MRU5HVEggKyAxXTsKICAgIGZvciAodW5zaWduZWQgaW50IGkgPSAwOyBpIDwgZGlnZXN0TGVuZ3RoOyBpKyspIHsKICAgICAgICBzbnByaW50ZihhY3R1YWxIYXNoICsgMiAqIGksIDMsICIlMDJ4IiwgKHVuc2lnbmVkIGludClkaWdlc3RbaV0pOwogICAgfQoKICAgIGNoYXIgbm9ybWFsaXplZEhhc2hbSEFTSF9MRU5HVEggKyAxXTsKICAgIGZvciAoaW50IGkgPSAwOyBpIDwgSEFTSF9MRU5HVEg7IGkrKykgewogICAgICAgIG5vcm1hbGl6ZWRIYXNoW2ldID0gKGNoYXIpdG9sb3dlcigodW5zaWduZWQgY2hhcilleHBlY3RlZFtpXSk7CiAgICB9CiAgICBub3JtYWxpemVkSGFzaFtIQVNIX0xFTkdUSF0gPSAnXDAnOwoKICAgIHByaW50ZigiRXhwZWN0ZWQgU0hBLTI1NjogICAlc1xuIiwgbm9ybWFsaXplZEhhc2gpOwogICAgcHJpbnRmKCJDYWxjdWxhdGVkIFNIQS0yNTY6ICVzXG4iLCBhY3R1YWxIYXNoKTsKCiAgICBpZiAoc3RyY21wKGFjdHVhbEhhc2gsIG5vcm1hbGl6ZWRIYXNoKSA9PSAwKSB7CiAgICAgICAgcHV0cygiUmVzdWx0OiBGaWxlIGlzIHVuY2hhbmdlZC4iKTsKICAgICAgICByZXR1cm4gMDsKICAgIH0KCiAgICBwdXRzKCJSZXN1bHQ6IEZpbGUgaGFzIGNoYW5nZWQuIik7CiAgICByZXR1cm4gMjsKfQo=
+/*
+ * SHA-256 file integrity checker
+ *
+ * Build with GCC and the OpenSSL development library. On Ubuntu or
+ * GitHub Codespaces, install the dependencies if needed:
+ *   sudo apt-get update
+ *   sudo apt-get install build-essential libssl-dev
+ *
+ * Build and test from this directory:
+ *   gcc -std=c11 -Wall -Wextra -pedantic main.c -o check_file -lcrypto
+ *   printf 'abc' > sha256-demo.txt
+ *   ./check_file sha256-demo.txt ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+ *
+ * Expected result: File is unchanged.
+ * Change the file with "printf 'abcd' > sha256-demo.txt", then repeat
+ * the same ./check_file command. Expected result: File has changed.
+ *
+ * For your own file, supply a SHA-256 hash from a trusted source
+ * or one you recorded while the file was known to be correct.
+ * Exit codes: 0 = match, 1 = error, 2 = mismatch.
+ */
+
+#include <ctype.h>
+#include <stdio.h>
+#include <string.h>
+#include <openssl/evp.h>
+
+#define HASH_LENGTH 64
+
+int main(int argc, char *argv[]) {
+    if (argc != 3) {
+        fprintf(stderr, "Usage: %s <file> <expected_sha256>\n", argv[0]);
+        return 1;
+    }
+
+    const char *filename = argv[1];
+    const char *expected = argv[2];
+
+    if (strlen(expected) != HASH_LENGTH ||
+        strspn(expected, "0123456789abcdefABCDEF") != HASH_LENGTH) {
+        fprintf(stderr, "Expected SHA-256 must contain 64 hexadecimal characters.\n");
+        return 1;
+    }
+
+    FILE *file = fopen(filename, "rb");
+    if (file == NULL) {
+        fprintf(stderr, "Could not open file: %s\n", filename);
+        return 1;
+    }
+
+    EVP_MD_CTX *context = EVP_MD_CTX_new();
+    if (context == NULL || EVP_DigestInit_ex(context, EVP_sha256(), NULL) != 1) {
+        fprintf(stderr, "Could not initialize SHA-256.\n");
+        EVP_MD_CTX_free(context);
+        fclose(file);
+        return 1;
+    }
+
+    unsigned char buffer[4096];
+    size_t bytesRead;
+
+    while ((bytesRead = fread(buffer, 1, sizeof(buffer), file)) > 0) {
+        if (EVP_DigestUpdate(context, buffer, bytesRead) != 1) {
+            fprintf(stderr, "Could not update SHA-256.\n");
+            EVP_MD_CTX_free(context);
+            fclose(file);
+            return 1;
+        }
+    }
+
+    int readError = ferror(file);
+    fclose(file);
+    if (readError) {
+        fprintf(stderr, "Could not read file: %s\n", filename);
+        EVP_MD_CTX_free(context);
+        return 1;
+    }
+
+    unsigned char digest[EVP_MAX_MD_SIZE];
+    unsigned int digestLength;
+    int finished = EVP_DigestFinal_ex(context, digest, &digestLength);
+    EVP_MD_CTX_free(context);
+
+    if (finished != 1 || digestLength != HASH_LENGTH / 2) {
+        fprintf(stderr, "Could not finish SHA-256 calculation.\n");
+        return 1;
+    }
+
+    char actualHash[HASH_LENGTH + 1];
+    for (unsigned int i = 0; i < digestLength; i++) {
+        snprintf(actualHash + 2 * i, 3, "%02x", (unsigned int)digest[i]);
+    }
+
+    char normalizedHash[HASH_LENGTH + 1];
+    for (int i = 0; i < HASH_LENGTH; i++) {
+        normalizedHash[i] = (char)tolower((unsigned char)expected[i]);
+    }
+    normalizedHash[HASH_LENGTH] = '\0';
+
+    printf("Expected SHA-256:   %s\n", normalizedHash);
+    printf("Calculated SHA-256: %s\n", actualHash);
+
+    if (strcmp(actualHash, normalizedHash) == 0) {
+        puts("Result: File is unchanged.");
+        return 0;
+    }
+
+    puts("Result: File has changed.");
+    return 2;
+}
